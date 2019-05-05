@@ -8,7 +8,7 @@ This function returns a single double for the Diffraction Loss using the Bulling
 
 Where:
 
-| Argument |  |
+| Argument | Details |
 | -------- | ---------- |
 | `txLat` | is the Latitude of the transmitter/start point in decimal degrees, e.g. -33.839535 |
 | `txLon` | is the Longitude of the transmitter/start point in decimal degrees, e.g. 151.206946 |
@@ -19,13 +19,19 @@ Where:
 | `frequency` | is the frequency of the antennae in Mhz, e.g. 1000 |
 
 GetProfilePoints(double txLat, double txLon, double rxLat, double rxLon)
+* TODO
 
 GetAzimuth(double txLat, double txLon, double rxLat, double rxLon)
+* TODO
 
 GetDistance(double txLat, double txLon, double rxLat, double rxLon)
+* TODO
 
 NextLon(double lat, double lon, double az, double distance)
+* TODO
 
 NextLat(double lat, double lon, double az, double distance)
+* TODO
 
 NextPoint(double lat, double lon, double az, double distance)
+* TODO
